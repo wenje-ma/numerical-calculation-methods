@@ -144,21 +144,21 @@ $\blacksquare$
 
 ## 习题 4-7 (Rayleigh 商的两个极值性质)
 
-设 $A$ 为 $n$ 阶实对称矩阵, 对任意非零向量 $x\in\mathbb{R}^{n}$, 称 $\dfrac{\left\langle Ax,x\right\rangle}{\left\langle x,x\right\rangle}=\dfrac{x^{\mathrm{T}}Ax}{x^{\mathrm{T}}x}$ 为 $A$ 的 Rayleigh 商, 求证
+设 $A$ 为 $n$ 阶实对称矩阵, 对任意非零向量 $x\in\mathbb{R}^{n}$, 称 $\dfrac{\left\lang Ax,x\right\rang}{\left\lang x,x\right\rang}=\dfrac{x^{\mathrm{T}}Ax}{x^{\mathrm{T}}x}$ 为 $A$ 的 Rayleigh 商, 求证
 
 $$
-\min_{x\ne0}\frac{\left\langle Ax,x\right\rangle}{\left\langle x,x\right\rangle}=\min\lambda\left(A\right),\qquad \max_{x\ne0}\frac{\left\langle Ax,x\right\rangle}{\left\langle x,x\right\rangle}=\max\lambda\left(A\right).
+\min_{x\ne0}\frac{\left\lang Ax,x\right\rang}{\left\lang x,x\right\rang}=\min\lambda\left(A\right),\qquad \max_{x\ne0}\frac{\left\lang Ax,x\right\rang}{\left\lang x,x\right\rang}=\max\lambda\left(A\right).
 $$
 
 ### 解答 4-7
 
-$A$ 实对称, 故存在正交矩阵 $Q=\left(q_1,\ldots,q_n\right)$ 使 $Q^{\mathrm{T}}AQ=\Lambda=\operatorname{diag}\left(\lambda_1,\ldots,\lambda_n\right)$, 其列 $q_i$ 是标准正交的特征向量. 对任意 $x\ne0$ 令 $x=Qc$, $c=\left(c_1,\ldots,c_n\right)^{\mathrm{T}}\ne0$, 则 $\left\langle x,x\right\rangle=c^{\mathrm{T}}Q^{\mathrm{T}}Qc=c^{\mathrm{T}}c=\sum_i c_i^{2}$, 而
+$A$ 实对称, 故存在正交矩阵 $Q=\left(q_1,\ldots,q_n\right)$ 使 $Q^{\mathrm{T}}AQ=\Lambda=\operatorname{diag}\left(\lambda_1,\ldots,\lambda_n\right)$, 其列 $q_i$ 是标准正交的特征向量. 对任意 $x\ne0$ 令 $x=Qc$, $c=\left(c_1,\ldots,c_n\right)^{\mathrm{T}}\ne0$, 则 $\left\lang x,x\right\rang=c^{\mathrm{T}}Q^{\mathrm{T}}Qc=c^{\mathrm{T}}c=\sum_i c_i^{2}$, 而
 
 $$
-\left\langle Ax,x\right\rangle=x^{\mathrm{T}}Ax=c^{\mathrm{T}}Q^{\mathrm{T}}AQc=c^{\mathrm{T}}\Lambda c=\sum_{i=1}^{n}\lambda_ic_i^{2}.
+\left\lang Ax,x\right\rang=x^{\mathrm{T}}Ax=c^{\mathrm{T}}Q^{\mathrm{T}}AQc=c^{\mathrm{T}}\Lambda c=\sum_{i=1}^{n}\lambda_ic_i^{2}.
 $$
 
-记 $R\left(x\right)=\dfrac{\left\langle Ax,x\right\rangle}{\left\langle x,x\right\rangle}$, 于是
+记 $R\left(x\right)=\dfrac{\left\lang Ax,x\right\rang}{\left\lang x,x\right\rang}$, 于是
 
 $$
 R\left(x\right)=\frac{\sum_{i=1}^{n}\lambda_ic_i^{2}}{\sum_{i=1}^{n}c_i^{2}}.
