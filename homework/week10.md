@@ -10,18 +10,18 @@
 
 ## 习题 7-16(2) (权系数给定, 确定节点)
 
-确定积分公式 $\displaystyle\int_0^2f\left(x\right)\mathrm{d}x\approx{}f\left(x_1\right)+f\left(x_2\right)$ 中的节点 $x_1,x_2$, 使公式具有尽可能高的代数精确度, 并指出该精确度.
+确定积分公式 $\displaystyle\int_0^2f(x)\mathrm{d}x\approx{}f(x_1)+f(x_2)$ 中的节点 $x_1,x_2$, 使公式具有尽可能高的代数精确度, 并指出该精确度.
 
 ## 习题 7-16(3) (三个参数, 确定节点与权)
 
-确定积分公式 $\displaystyle\int_{-1}^{1}f\left(x\right)\mathrm{d}x\approx{}A_1f\left(x_1\right)+A_2f\left(0\right)+f\left(1\right)$ 中的 $A_1,A_2,x_1$, 使公式具有尽可能高的代数精确度.
+确定积分公式 $\displaystyle\int_{-1}^{1}f(x)\mathrm{d}x\approx{}A_1f(x_1)+A_2f(0)+f(1)$ 中的 $A_1,A_2,x_1$, 使公式具有尽可能高的代数精确度.
 
 ## 习题 7-18 (带权 $\sqrt{x}$ 的 Gauss 型公式)
 
 试确定 $x_1,x_2,A_1,A_2$, 使求积公式
 
 $$
-\int_0^1\sqrt{x}\,f\left(x\right)\mathrm{d}x\approx{}A_1f\left(x_1\right)+A_2f\left(x_2\right)
+\int_0^1\sqrt{x}\,f(x)\mathrm{d}x\approx{}A_1f(x_1)+A_2f(x_2)
 $$
 
 成为 Gauss 型求积公式.

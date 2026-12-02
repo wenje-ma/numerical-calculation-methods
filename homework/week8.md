@@ -12,16 +12,16 @@
 
 ## 习题 6-10 (线性无关与 Gram 行列式)
 
-证明函数系 $\left\{\varphi_0,\varphi_1,\ldots,\varphi_n\right\}$ 线性无关的充要条件是 Gram 行列式 $G\left(\varphi_0,\varphi_1,\ldots,\varphi_n\right)\ne0$.
+证明函数系 $\{\varphi_0,\varphi_1,\ldots,\varphi_n\}$ 线性无关的充要条件是 Gram 行列式 $G(\varphi_0,\varphi_1,\ldots,\varphi_n)\ne0$.
 
-## 习题 6-13(2) (一次最佳平方逼近: $f\left(x\right)=e^{x}$ 在 $\left[0,1\right]$ 上)
+## 习题 6-13(2) (一次最佳平方逼近: $f(x)=e^{x}$ 在 $[0,1]$ 上)
 
-求 $f\left(x\right)=e^{x}$ 在 $\left[0,1\right]$ 上关于权函数 $\omega\left(x\right)\equiv1$ 的一次最佳平方逼近多项式.
+求 $f(x)=e^{x}$ 在 $[0,1]$ 上关于权函数 $\omega(x)\equiv1$ 的一次最佳平方逼近多项式.
 
-## 习题 6-15 (用 Legendre 多项式求 $f\left(x\right)=\sin{}x$ 的三次最佳平方逼近)
+## 习题 6-15 (用 Legendre 多项式求 $f(x)=\sin{}x$ 的三次最佳平方逼近)
 
-利用 Legendre 多项式, 求 $f\left(x\right)=\sin{}x$ 在 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 上的三次最佳平方逼近多项式 $P_3\left(x\right)$, 并计算均方误差 $\int_{-\pi/2}^{\pi/2}\left[\sin{}x-P_3\left(x\right)\right]^{2}\mathrm{d}x$.
+利用 Legendre 多项式, 求 $f(x)=\sin{}x$ 在 $[-\dfrac{\pi}{2},\dfrac{\pi}{2}]$ 上的三次最佳平方逼近多项式 $P_3(x)$, 并计算均方误差 $\int_{-\pi/2}^{\pi/2}[\sin{}x-P_3(x)]^{2}\mathrm{d}x$.
 
 ## 习题 7-3 (两点公式与三点公式的精度)
 
-设 $f\left(x\right)=\dfrac{1}{\left(1+x\right)^{2}}$, 取步长 $h=0.1$, 分别用二点公式和三点公式计算 $f'\left(0.5\right)$, 并估计误差.
+设 $f(x)=\dfrac{1}{(1+x)^{2}}$, 取步长 $h=0.1$, 分别用二点公式和三点公式计算 $f'(0.5)$, 并估计误差.

@@ -24,7 +24,7 @@ $$
 A=\begin{pmatrix}6&13&-17\\13&29&-38\\-17&-38&50\end{pmatrix},
 $$
 
-求 $\operatorname{cond}\left(A\right)_1$ 及 $\operatorname{cond}\left(A\right)_\infty$, 并说明方程组 $Ax=b$ 是否病态.
+求 $\operatorname{cond}(A)_1$ 及 $\operatorname{cond}(A)_\infty$, 并说明方程组 $Ax=b$ 是否病态.
 
 ## 习题 3-3 (Jacobi 与 Gauss-Seidel 迭代四次比较)
 
@@ -34,4 +34,4 @@ $$
 \begin{cases}x_1+2x_2-2x_3=1,\\x_1+x_2+x_3=1,\\2x_1+2x_2+x_3=1,\end{cases}
 $$
 
-取初值 $x^{\left(0\right)}=\left(0,0,0\right)^{\mathrm{T}}$, 迭代 $4$ 次, 并比较它们的计算结果.
+取初值 $x^{(0)}=(0,0,0)^{\mathrm{T}}$, 迭代 $4$ 次, 并比较它们的计算结果.
