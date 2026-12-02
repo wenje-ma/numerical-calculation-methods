@@ -15,7 +15,7 @@ $$
 设有方程组
 
 $$
-\begin{cases}10x_1+4x_2+4x_3=13,\\ 4x_1+10x_2+8x_3=11,\\ 4x_1+8x_2+10x_3=25.\end{cases}
+\begin{cases}10x_1+4x_2+4x_3=13,\\4x_1+10x_2+8x_3=11,\\4x_1+8x_2+10x_3=25.\end{cases}
 $$
 
 (1) 分别写出 Jacobi 迭代法, Gauss-Seidel 迭代法及 SOR 法 ($\omega=1.35$) 的计算公式及迭代矩阵;
