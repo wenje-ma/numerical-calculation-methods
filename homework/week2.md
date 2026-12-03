@@ -4,18 +4,18 @@
 
 试改变下列表达式, 使计算结果比较精确:
 
-(1) $\df{1}{1+2x}-\df{1-x}{1+x}$, $\lv{}x\rv\ll1$;
+(1) $\dfrac{1}{1+2x}-\dfrac{1-x}{1+x}$, $\lvert{}x\rvert\ll1$;
 
-(2) $\sqrt{x+\df{1}{x}}-\sqrt{x-\df{1}{x}}$, $\lv{}x\rv\gg1$;
+(2) $\sqrt{x+\dfrac{1}{x}}-\sqrt{x-\dfrac{1}{x}}$, $\lvert{}x\rvert\gg1$;
 
-(3) $\df{\tan{}x-\sin{}x}{x^{2}}$, $\lv{}x\rv\ll1$ 且 $x\ne0$.
+(3) $\dfrac{\tan{}x-\sin{}x}{x^{2}}$, $\lvert{}x\rvert\ll1$ 且 $x\ne0$.
 
 ## 习题 2-1 (三种直接法解两个三阶方程组)
 
 分别用 Gauss 消去法, 列主元素法与全主元素法解下列方程组, 计算过程保留 $3$ 位小数:
 
 $$
-(\rm{A})\,\begin{cases}2x_1+6x_2-4x_3=4,\\x_1+4x_2-5x_3=3,\\6x_1-x_2+18x_3=2;\end{cases}\quad(\rm{B})\,\begin{cases}2x_1+x_2+2x_3=6,\\4x_1+3x_2+x_3=11,\\6x_1+x_2+5x_3=13.\end{cases}
+(\mathrm{A})\,\begin{cases}2x_1+6x_2-4x_3=4,\\x_1+4x_2-5x_3=3,\\6x_1-x_2+18x_3=2;\end{cases}\quad(\mathrm{B})\,\begin{cases}2x_1+x_2+2x_3=6,\\4x_1+3x_2+x_3=11,\\6x_1+x_2+5x_3=13.\end{cases}
 $$
 
 ## 习题 2-2 (用三角分解法解习题 2-1 的两个方程组)
