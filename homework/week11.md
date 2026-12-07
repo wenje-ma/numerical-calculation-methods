@@ -5,7 +5,7 @@
 用三点及五点 Gauss-Legendre 求积公式计算积分
 
 $$
-I=\int_0^1\frac{2\sin(2x-1)}{3-2x}\,\mathrm{d}x.
+I=\int_0^1\frac{2\sin(2x-1)}{3-2x}\,dx.
 $$
 
 ## 习题 7-26(1) (二重积分的复化梯形与复化 Simpson)
@@ -13,7 +13,7 @@ $$
 设 $n=m=4$, 分别用复化梯形公式和复化 Simpson 公式计算二重积分
 
 $$
-Y=\int_{1.0}^{1.5}\mathrm{d}x\int_{1.2}^{1.6}\ln(x+2y)\mathrm{d}y,
+Y=\int_{1.0}^{1.5}dx\int_{1.2}^{1.6}\ln(x+2y)dy,
 $$
 
 并将计算结果与精确值作比较.
