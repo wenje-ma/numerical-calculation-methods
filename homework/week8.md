@@ -12,7 +12,7 @@
 
 ## 习题 6-10 (线性无关与 Gram 行列式)
 
-证明函数系 $\{\varphi_0,\varphi_1,\ldots,\varphi_n\}$ 线性无关的充要条件是 Gram 行列式 $G(\varphi_0,\varphi_1,\ldots,\varphi_n)\ne0$.
+证明函数系 $\{\phi_0,\phi_1,\ldots,\phi_n\}$ 线性无关的充要条件是 Gram 行列式 $G(\phi_0,\phi_1,\ldots,\phi_n)\ne0$.
 
 ## 习题 6-13(2) (一次最佳平方逼近: $f(x)=e^{x}$ 在 $[0,1]$ 上)
 

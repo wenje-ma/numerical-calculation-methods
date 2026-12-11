@@ -4,11 +4,11 @@
 
 试改变下列表达式, 使计算结果比较精确:
 
-(1) $\dfrac{1}{1+2x}-\dfrac{1-x}{1+x}$, $\lvert{}x\rvert\ll1$;
+(1) $\dfrac{1}{1+2x}-\dfrac{1-x}{1+x}$, $|x|\ll1$;
 
-(2) $\sqrt{x+\dfrac{1}{x}}-\sqrt{x-\dfrac{1}{x}}$, $\lvert{}x\rvert\gg1$;
+(2) $\sqrt{x+\dfrac{1}{x}}-\sqrt{x-\dfrac{1}{x}}$, $|x|\gg1$;
 
-(3) $\dfrac{\tan{}x-\sin{}x}{x^{2}}$, $\lvert{}x\rvert\ll1$ 且 $x\ne0$.
+(3) $\dfrac{\tan{}x-\sin{}x}{x^{2}}$, $|x|\ll1$ 且 $x\ne0$.
 
 ## 习题 2-1 (三种直接法解两个三阶方程组)
 

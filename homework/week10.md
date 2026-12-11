@@ -2,11 +2,11 @@
 
 ## 习题 7-13(1) (梯形公式的逐次分半算法)
 
-用梯形公式的逐次分半算法计算积分 $\displaystyle\int_0^{\pi}\frac{dx}{x+\cos{}x}$, 要求误差不超过 $\varepsilon=3\times10^{-4}$.
+用梯形公式的逐次分半算法计算积分 $\displaystyle\int_0^{\pi}\frac{dx}{x+\cos{}x}$, 要求误差不超过 $\epsilon=3\times10^{-4}$.
 
 ## 习题 7-15 (Romberg 方法)
 
-用 Romberg 方法计算积分 $I=\displaystyle\int_0^1e^{-x^{2}}dx$, 要求误差不超过 $\varepsilon=10^{-4}$.
+用 Romberg 方法计算积分 $I=\displaystyle\int_0^1e^{-x^{2}}dx$, 要求误差不超过 $\epsilon=10^{-4}$.
 
 ## 习题 7-16(2) (权系数给定, 确定节点)
 
